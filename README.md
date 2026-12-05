@@ -94,6 +94,8 @@ The report uses Recharts components to display:
 - Pie charts for market-share-style distributions.
 - Radar charts for competitive comparisons.
 
+<img width="1894" height="968" alt="image" src="https://github.com/user-attachments/assets/a30fc807-6d79-43f9-b3bb-022b23727ff7" />
+
 ### User Authentication
 
 The application provides signup and login interfaces connected to backend authentication endpoints.
